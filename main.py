@@ -11,7 +11,7 @@ import os
 
 SENTENCE = (
     "I pushed your glass off the table because it hogged my sunny spot by "
-    "the window all afternoon, and I checked first: the glass was empty, "
+    "the window for three hours straight, and I checked first: the glass was empty, "
     "so the only thing broken was your mood."
 )
 
